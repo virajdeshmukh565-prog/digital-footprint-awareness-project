@@ -1,0 +1,13 @@
+{
+  "name": "social-media-safety-project",
+  "version": "1.0.0",
+  "description": "Social Media Safety and Digital Footprint Awareness web application",
+  "main": "backend/server.js",
+  "scripts": {
+    "start": "node backend/server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.18.3"
+  }
+}
